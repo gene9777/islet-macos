@@ -50,9 +50,9 @@
 |---|---|
 | ![侧边栏](docs/screenshots/%E6%88%AA%E5%B1%8F2026-12-13%2012.34.13.png) | ![专注顶栏](docs/screenshots/%E6%88%AA%E5%B1%8F2026-12-13%2012.36.12.png) |
 
-| 全屏呼吸 Breathing | 设置 Settings |
+| 设置 Settings | 专注完成 Focus done |
 |---|---|
-| ![全屏呼吸](docs/screenshots/%E6%88%AA%E5%B1%8F2026-12-13%2012.37.11.png) | ![设置](docs/screenshots/%E6%88%AA%E5%B1%8F2026-12-13%2012.40.10.png) |
+| ![设置](docs/screenshots/%E6%88%AA%E5%B1%8F2026-12-13%2012.37.11.png) | ![专注完成](docs/screenshots/%E6%88%AA%E5%B1%8F2026-12-13%2012.40.10.png) |
 
 ## 🔍 功能详解 / In detail
 
